@@ -75,9 +75,6 @@ Run the application:
 streamlit run app.py
 ```
 
-## 📷 Screenshot
-
-(Add a screenshot of your Streamlit app here.)
 
 ## 📌 Future Improvements
 
